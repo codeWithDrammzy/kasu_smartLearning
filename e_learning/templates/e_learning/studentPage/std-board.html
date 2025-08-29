@@ -1,0 +1,48 @@
+{% extends "e_learning/main.html" %}
+
+
+
+{% block content %}
+
+   <!-- Header -->
+      <div class="flex justify-between items-center mb-6">
+        <h1 class="text-2xl font-bold text-green-700">Welcome, Student</h1>
+        <div class="flex gap-2">
+          <input type="text" placeholder="Search materials..." class="px-4 py-2 rounded-lg border focus:ring-2 focus:ring-green-500">
+          <button class="bg-green-700 text-white px-4 py-2 rounded-lg hover:bg-green-800">Search</button>
+        </div>
+      </div>
+
+      <!-- Material Section -->
+      <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+        <h2 class="text-xl font-semibold mb-4">Lecture 1: Introduction to Programming</h2>
+        <div class="border p-4 bg-gray-50 rounded-lg h-64 overflow-y-auto text-sm leading-relaxed">
+          <p>
+            Programming is the process of creating a set of instructions that tell a computer how to perform a task.
+            In this lecture, you will learn about the basics of programming, including variables, data types, and logic flow...
+          </p>
+        </div>
+        <div class="flex gap-4 mt-4">
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Read More</button>
+          <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">Listen Audio</button>
+        </div>
+        <p class="text-xs text-gray-500 mt-2">Status: <span class="text-green-700 font-medium">In Progress</span></p>
+      </div>
+
+      <!-- Another Material -->
+      <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+        <h2 class="text-xl font-semibold mb-4">Lecture 2: Data Structures</h2>
+        <div class="border p-4 bg-gray-50 rounded-lg h-64 overflow-y-auto text-sm leading-relaxed">
+          <p>
+            Data structures are ways of organizing and storing data so that they can be accessed and worked with efficiently.
+            Common data structures include arrays, linked lists, stacks, and queues...
+          </p>
+        </div>
+        <div class="flex gap-4 mt-4">
+          <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Read More</button>
+          <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">Listen Audio</button>
+        </div>
+        <p class="text-xs text-gray-500 mt-2">Status: <span class="text-yellow-600 font-medium">Not Started</span></p>
+      </div>
+
+{% endblock %}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lecturer Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-600 p-4 text-white flex justify-between">
+    <h1 class="text-lg font-bold">Lecturer Dashboard</h1>
+    <div>
+      <a href="#" class="mr-4 hover:underline">Profile</a>
+      <a href="#" class="hover:underline">Logout</a>
+    </div>
+  </nav>
+
+  <div class="max-w-6xl mx-auto mt-8 p-4">
+
+    <!-- Welcome Section -->
+    <div class="bg-white shadow rounded-lg p-6 mb-6">
+      <h2 class="text-2xl font-semibold mb-2">Welcome, Lecturer!</h2>
+      <p class="text-gray-600">Manage your students, upload materials, and share audio lectures.</p>
+    </div>
+
+    <!-- Actions Grid -->
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- Upload Material -->
+      <div class="bg-white shadow rounded-lg p-6 text-center hover:shadow-md">
+        <h3 class="text-xl font-semibold mb-2">Upload Materials</h3>
+        <p class="text-gray-600 mb-4">Upload PDFs, Docs, or lecture notes for your students.</p>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Upload</button>
+      </div>
+
+      <!-- Upload Audio -->
+      <div class="bg-white shadow rounded-lg p-6 text-center hover:shadow-md">
+        <h3 class="text-xl font-semibold mb-2">Upload Audio Lecture</h3>
+        <p class="text-gray-600 mb-4">Record or upload audio lectures for students to listen.</p>
+        <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700">Upload</button>
+      </div>
+
+      <!-- Manage Students -->
+      <div class="bg-white shadow rounded-lg p-6 text-center hover:shadow-md">
+        <h3 class="text-xl font-semibold mb-2">Manage Students</h3>
+        <p class="text-gray-600 mb-4">View students, assign materials, and track activity.</p>
+        <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700">Manage</button>
+      </div>
+
+    </div>
+
+    <!-- Recent Uploads -->
+    <div class="bg-white shadow rounded-lg p-6 mt-8">
+      <h3 class="text-xl font-semibold mb-4">Recent Uploads</h3>
+      <ul class="divide-y divide-gray-200">
+        <li class="py-2 flex justify-between">
+          <span>Lecture Notes - Week 1</span>
+          <a href="#" class="text-blue-600 hover:underline">View</a>
+        </li>
+        <li class="py-2 flex justify-between">
+          <span>Introduction to Programming (Audio)</span>
+          <a href="#" class="text-blue-600 hover:underline">Listen</a>
+        </li>
+        <li class="py-2 flex justify-between">
+          <span>Assignment 1</span>
+          <a href="#" class="text-blue-600 hover:underline">Download</a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>

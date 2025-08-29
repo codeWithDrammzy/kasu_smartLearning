@@ -1,0 +1,20 @@
+{% extends "e_learning/base.html" %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+<div class="flex items-center justify-center min-h-screen bg-gray-100 pt-24 pb-12">
+  <div class="bg-white shadow-lg rounded-2xl w-full max-w-lg p-8">
+    <h2 class="text-2xl font-bold text-green-700 text-center mb-6">Student Signup</h2>
+
+    <form method="POST" class="space-y-5"> 
+      {% csrf_token %}
+      {{ form|crispy }}
+      <!-- Cst21Nd0222 -->
+      <button type="submit"
+        class="w-full mt-4 bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700">
+        Register
+      </button>
+    </form>
+  </div>
+</div>
+{% endblock %}

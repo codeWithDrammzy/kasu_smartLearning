@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KASU Smart E-Learning Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-green-700">KASU E-Learning</h1>
+      <ul class="hidden md:flex space-x-8 font-medium">
+        <li><a href="{% url '' %}" class="hover:text-green-700">Home</a></li>
+        <li><a href="#" class="hover:text-green-700">Courses</a></li>
+        <li><a href="#" class="hover:text-green-700">About</a></li>
+        <li><a href="#" class="hover:text-green-700">Contact</a></li>
+      </ul>
+      <div class="space-x-4">
+        <button class="px-4 py-2 border rounded-lg text-green-700 border-green-700 hover:bg-green-50">
+         <a href="{% url 'my-login' %}"> Login </a>  
+        </button>
+        <button class="px-4 py-2 border rounded-lg text-white border-green-700 bg-green-700">
+         <a href="{% url 'sign-up' %}"> Sign Up </a>  
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  {%block content%}
+
+
+
+  {% endblock %}
+
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>&copy; 2025 Kaduna State University - Smart E-Learning. All rights reserved.</p>
+      <div class="flex space-x-6 mt-4 md:mt-0">
+        <a href="#" class="hover:text-gray-200">Facebook</a>
+        <a href="#" class="hover:text-gray-200">Twitter</a>
+        <a href="#" class="hover:text-gray-200">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
